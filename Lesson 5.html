@@ -1,0 +1,71 @@
+<html>
+    <head>
+        <title>Lesson five-forms</title>
+    </head>
+    <body>
+        <center><h1>HTML Forms</h1></center>
+
+        <!-- Html forms are used to collect user data and store the same data inside of a datebase.Forms in html are introduced by the use of form tag element.To have a partition inside of the form we use the fieldset tag element.To label/give a heading to the partitionn we use the legend tag element.A for uses different input types to collect the user data i.e ntext,email,password,data,file etc... -->
+
+        <form >
+            <!--First partition starts here -->
+            <fieldset>
+                <legend>Personal details</legend>
+                <input type="text" placeholder="Enter the full names"> <br> <br>
+
+                <input type="number" placeholder="Enter your ID Number"> <br> <br>
+
+                <input type="email" placeholder="Enter the email address"> <br> <br>
+
+                <input type="password" placeholder="Enter yoyr password here"> <br> <br>
+
+                <label> Your DOB</label>
+                <input type="date">
+            </fieldset>
+            <!-- first partition ends here -->
+             <!-- Second partition starts here -->
+              <fieldset>
+            <legend>Selections</legend>
+
+
+            <label>Your interests/Hobbies</label>
+            <input type="checkbox">Swimming <br>
+            <input type="checkbox">Riding <br>
+            <input type="checkbox">Reading <br>
+            <input type="checkbox">Coding <br>
+
+            <label for="Your Gender"></label>
+            <input type="Radio" name="Gender"> Male <br>
+            <input type="radio" name="gender"> Female <br> <br>
+
+            <label for="Pick your profile picture"></label>
+            <input type="file"> <br><br>
+
+            <label>Select a course</label> <br>
+            <select>
+                <option value="0">Choose a course</option>
+                <option value="1"> Bachelors of Computer science</option>
+                <option value="2">Bachelors of Business Information Technology</option>
+             </select>
+
+              </fieldset>
+              <!-- second partition ends here -->
+               <!-- Third partition starts here -->
+                <fieldset>
+                    <legend>Feedback</legend>
+
+                    <label>Leave a comment</label> <br>
+                    <textarea cols="80" rows="5" placeholder="Type your feedback here.."></textarea> <br> <br>
+
+                    <!-- end of third partition -->
+
+                     <input type="submit" value="Make Application"> <br>
+
+
+                     <input type="reset">
+
+                </fieldset>
+         
+        </form>
+    </body>
+</html>
